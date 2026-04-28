@@ -1,0 +1,6 @@
+FactorizeTest.HandlesOne 6 0.000198869
+FactorizeTest.HandlesPrimeNumber 3 0.000323418
+FactorizeTest.HandlesCompositeNumber 3 0.000339112
+FactorizeTest.HandlesPowerOfPrime 3 0.000308737
+FactorizeTest.HandlesLargerNumber 3 0.000340112
+---

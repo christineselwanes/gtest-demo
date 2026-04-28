@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/prime_test.dir/test_prime.cpp.o -o prime_test  libprime_lib.a /usr/lib/aarch64-linux-gnu/libgtest_main.a /usr/lib/aarch64-linux-gnu/libgtest.a 

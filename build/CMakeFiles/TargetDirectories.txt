@@ -1,0 +1,5 @@
+/home/ubuntu/gtest-demo/build/CMakeFiles/prime_lib.dir
+/home/ubuntu/gtest-demo/build/CMakeFiles/prime_test.dir
+/home/ubuntu/gtest-demo/build/CMakeFiles/test.dir
+/home/ubuntu/gtest-demo/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/gtest-demo/build/CMakeFiles/rebuild_cache.dir
